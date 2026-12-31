@@ -4,6 +4,6 @@ window.codexaStaticContent={
  ar:{headline:'نحوّل أفكارك إلى حقيقة.',description:'في Codexa AI بنصمم ونبرمج سيستمات لأي مجال: جيم، عيادات، موارد بشرية، مطاعم، مدارس ومصانع. ومعاها المواقع والتطبيقات وحلول الذكاء الاصطناعي، كله على مقاس شغلك.',about:'نصمّم تجارب رقمية تجمع بين الابتكار والدقة وسهولة الاستخدام. نعمل معك من أول فكرة حتى إطلاق منتج يلائم احتياجات مشروعك.',experience:'5 سنوات من الخبرة'},
  en:{headline:'We turn ideas into reality.',description:'At Codexa AI we design and build systems for any field: gyms, clinics, HR, restaurants, schools and factories, plus the websites, apps and AI solutions around them.',about:'We craft digital experiences balancing innovation, quality and usability, from your first idea to launch.',experience:'5 years of experience'},
  services:window.codexaStaticServices,
- offer:{price:'1999',discount:'50%',active:true,arNote:'الدفع بعد الاستلام وفق الشروط المتفق عليها.',enNote:'Pay after delivery according to agreed terms.',arDisclaimer:'السعر والخصم للباقات المشمولة بالعرض فقط. تُحدد التفاصيل قبل التعاقد.',enDisclaimer:'Starting price and discount apply to eligible packages only. Confirm all terms before agreement.'},
+ offer:{price:'1999',active:true,arNote:'الدفع بعد الاستلام وفق الشروط المتفق عليها.',enNote:'Pay after delivery according to agreed terms.',arDisclaimer:'سعر البداية، وتُحدد التفاصيل قبل التعاقد.',enDisclaimer:'Starting price. Details are agreed before the contract.'},
  projects:[]
 };

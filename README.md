@@ -18,7 +18,7 @@ Arabic/English responsive brand website, five service cards, price offer, real i
 2. Copy `.env.example` to `.env` and change `ADMIN_EMAIL`, `ADMIN_PASSWORD` and `SESSION_SECRET` (generate secret with `node -e "console.log(require('crypto').randomBytes(48).toString('hex'))"`).
 3. For local testing use `NODE_ENV=development`, `TRUST_PROXY=0`, and `BASE_URL=http://localhost:3000` in `.env`.
 4. Start with `npm start`. Public site: `http://localhost:3000`, admin: `http://localhost:3000/admin`.
-5. In the admin panel, verify the 5-year experience wording, starting price, 50% discount eligibility and all offer terms **before publishing**.
+5. In the admin panel, verify the 5-year experience wording, starting price, and all pricing terms **before publishing**.
 
 ## Real features
 
@@ -47,7 +47,7 @@ Use a **Node.js host with persistent storage** such as Railway with a mounted pe
 - Admin login has **one server-configured credential**; no multi-user permissions/roles, password reset, rich WYSIWYG editor, native image uploads or third-party analytics. These require further implementation.
 - Project images are HTTPS URLs managed by the administrator. Do not enter arbitrary URLs unless trusted.
 - The 5 years claim is **marked as unverified**, per the brief. Update it in the admin panel after confirming.
-- The price and discount are drafts until verified; there is no payment processing, automatic WhatsApp submission, or false analytics data.
+- The price is a draft until verified; there is no payment processing, automatic WhatsApp submission, or false analytics data.
 - The privacy page is a draft, **not legal advice**; adapt to actual retention rules, company contact details and applicable laws before launch.
 - Backups: back up `/data` regularly, including SQLite WAL/shm files consistently (prefer SQLite online backup procedures).
 - If user-generated HTML/rich text is later added, enforce strict sanitization.
