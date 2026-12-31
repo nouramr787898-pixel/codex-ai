@@ -19,8 +19,7 @@
  }
  if('IntersectionObserver' in window){
   const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{
-   if(entry.isIntersecting)animate(entry.target);
-   else{stop(entry.target);entry.target.textContent=reduced.matches?entry.target.dataset.target:'1'}
+   if(entry.isIntersecting){observer.unobserve(entry.target);animate(entry.target)}
   }),{threshold:.5});
   counters.forEach(el=>observer.observe(el));
  }else counters.forEach(animate);

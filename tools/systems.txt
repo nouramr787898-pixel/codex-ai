@@ -1,0 +1,214 @@
+# health|الطب والصحة|Healthcare
+العيادات الطبية|Medical Clinics|حجز المواعيد، ملف كل مريض، الروشتات والحسابات|Appointments, patient files, prescriptions and billing
+عيادات الأسنان|Dental Clinics|خريطة الأسنان، خطة العلاج، الأقساط|Tooth charts, treatment plans, instalments
+المستشفيات|Hospitals|الأقسام والأسرّة، دخول وخروج المرضى، الفواتير|Wards and beds, admissions, invoicing
+المراكز الطبية|Medical Centers|جداول الأطباء، الاستقبال، نسب الأطباء|Doctor schedules, reception, doctor shares
+معامل التحاليل|Medical Laboratories|تسجيل العينات، النتائج، إرسالها للمريض|Sample tracking, results, delivery to patients
+مراكز الأشعة|Radiology Centers|المواعيد، حفظ الأشعة، التقارير|Booking, scan archive, reports
+الصيدليات|Pharmacies|المخزون، تواريخ الصلاحية، البيع والمشتريات|Stock, expiry dates, sales and purchases
+مخازن الأدوية|Drug Warehouses|التشغيلات والصلاحية، طلبات الصيدليات، التوزيع|Batches and expiry, pharmacy orders, distribution
+مراكز العلاج الطبيعي|Physiotherapy Centers|جلسات كل مريض، التمارين، متابعة التحسن|Patient sessions, exercises, progress tracking
+مراكز التغذية والتخسيس|Nutrition Centers|القياسات، الأنظمة الغذائية، المتابعة الأسبوعية|Measurements, diet plans, weekly follow-up
+عيادات الجلدية والليزر|Dermatology & Laser Clinics|جلسات الليزر، صور قبل وبعد، الباقات|Laser sessions, before and after photos, packages
+عيادات العيون|Eye Clinics|قياس النظر، ملف المريض، العمليات|Eye tests, patient files, surgeries
+محلات النظارات والبصريات|Optical Stores|مقاسات العدسات، الطلبات، المخزون|Lens prescriptions, orders, stock
+عيادات الأطفال|Pediatric Clinics|جدول التطعيمات، منحنى النمو، المواعيد|Vaccination schedule, growth charts, appointments
+عيادات النساء والتوليد|Obstetrics Clinics|متابعة الحمل، السونار، تنبيه المواعيد|Pregnancy follow-up, ultrasound, reminders
+مراكز الصحة النفسية|Mental Health Centers|جلسات سرية، ملاحظات المعالج، المواعيد|Private sessions, therapist notes, scheduling
+مراكز التخاطب وتنمية المهارات|Speech Therapy Centers|خطة كل طفل، تقييم الجلسات، تقارير لولي الأمر|Child plans, session evaluation, parent reports
+التمريض المنزلي|Home Nursing|توزيع الزيارات، متابعة الحالة، الحسابات|Visit assignment, case follow-up, accounts
+شركات المستلزمات الطبية|Medical Supplies Companies|الأصناف والتشغيلات، عروض الأسعار، التحصيل|Items and batches, quotations, collections
+الإسعاف الخاص|Private Ambulance Services|استقبال البلاغات، توزيع السيارات، سجل الرحلات|Call intake, vehicle dispatch, trip log
+# sports|الرياضة واللياقة|Sports & Fitness
+الجيم وصالات اللياقة|Gyms & Fitness Clubs|الاشتراكات، الدخول بالكود، تنبيه قبل الانتهاء|Memberships, code check-in, renewal alerts
+جيم السيدات|Ladies' Gyms|اشتراكات وحصص، المدربات، الدخول|Memberships and classes, trainers, check-in
+الأكاديميات الرياضية|Sports Academies|المجموعات، حضور اللاعبين، الاشتراكات|Groups, player attendance, subscriptions
+ملاعب الكورة|Football Pitches|حجز بالساعة، العربون، منع تعارض المواعيد|Hourly booking, deposits, no double booking
+الأندية الاجتماعية|Social Clubs|العضويات، كارنيهات الأعضاء، حجز الأنشطة|Memberships, member cards, activity booking
+حمامات السباحة|Swimming Pools|تذاكر واشتراكات، مجموعات التعليم، السعة|Tickets and passes, lessons, capacity
+مدارس الفنون القتالية|Martial Arts Schools|الأحزمة والاختبارات، الحضور، الاشتراكات|Belts and exams, attendance, fees
+استوديوهات اليوجا والبيلاتس|Yoga & Pilates Studios|جدول الحصص، حجز الأماكن، الباقات|Class timetable, seat booking, packages
+المدرب الشخصي|Personal Trainers|برنامج كل عميل، القياسات، المدفوعات|Client programs, measurements, payments
+تنظيم البطولات|Tournament Management|الفرق والمباريات، النتائج، ترتيب الفرق|Teams and fixtures, results, standings
+# business|الشركات والإدارة|Business & Management
+الموارد البشرية HR|HR Management|ملفات الموظفين، الإجازات، التقييم|Employee files, leave, evaluations
+الحضور والانصراف|Time & Attendance|بصمة أو موبايل، التأخير، تقارير يومية|Fingerprint or mobile, lateness, daily reports
+المرتبات والأجور|Payroll|المرتب والخصومات، السلف، قسيمة لكل موظف|Salaries and deductions, advances, payslips
+إدارة العملاء CRM|Customer Relationship Management|بيانات العملاء، المتابعات، فرص البيع|Customer records, follow-ups, sales pipeline
+إدارة موارد الشركات ERP|Enterprise Resource Planning|الحسابات والمخزون، المشتريات، كل الأقسام في مكان|Finance and stock, purchasing, all departments together
+الحسابات والمالية|Accounting & Finance|القيود، الميزانية، التقارير المالية|Journal entries, balance sheet, financial reports
+الفواتير وعروض الأسعار|Invoicing & Quotations|فاتورة في ثواني، عروض أسعار، متابعة السداد|Quick invoices, quotations, payment tracking
+إدارة المهام والمشاريع|Tasks & Projects|توزيع المهام، المواعيد، نسبة الإنجاز|Task assignment, deadlines, progress
+إدارة المخازن|Warehouse Management|الوارد والمنصرف، الجرد، تنبيه النواقص|Stock in and out, counts, low stock alerts
+المشتريات والموردين|Procurement & Suppliers|طلبات الشراء، مقارنة الأسعار، حساب كل مورد|Purchase orders, price comparison, supplier accounts
+الكول سنتر وخدمة العملاء|Call Centers|تسجيل المكالمات والشكاوى، التوزيع، قياس الأداء|Call and complaint log, routing, performance
+الدعم الفني والتذاكر|Help Desk & Ticketing|تذكرة لكل طلب، الأولوية، وقت الحل|Ticket per request, priority, resolution time
+الأرشيف وإدارة المستندات|Document Management|رفع الملفات، بحث سريع، صلاحيات|File upload, quick search, permissions
+التوظيف وفرز السير الذاتية|Recruitment|الوظايف، المتقدمين، مواعيد المقابلات|Job posts, applicants, interviews
+مناديب المبيعات|Field Sales|خط سير المندوب، الطلبات، التحصيل|Rep routes, orders, collections
+العقود والاتفاقيات|Contract Management|العقود، تنبيه التجديد، المرفقات|Contracts, renewal alerts, attachments
+الأصول والعهد|Assets & Custody|عهدة كل موظف، الصيانة، الإهلاك|Employee custody, maintenance, depreciation
+الاجتماعات والقرارات|Meetings Management|المواعيد، محضر الاجتماع، متابعة القرارات|Scheduling, minutes, decision tracking
+التدريب الداخلي للموظفين|Staff Training|الدورات، الاختبارات، شهادات الموظفين|Courses, tests, staff certificates
+لوحات متابعة الإدارة|Executive Dashboards|أرقام اليوم، مقارنة الفروع، تنبيهات|Daily figures, branch comparison, alerts
+# food|المطاعم والأغذية|Food & Beverage
+المطاعم|Restaurants|الترابيزات والطلبات، المطبخ، الكاشير|Tables and orders, kitchen, cashier
+الكافيهات|Cafés|طلب بالكود، شاشة الباريستا، المخزون|QR ordering, barista screen, stock
+الوجبات السريعة والدليفري|Fast Food & Delivery|طلبات التليفون، الطيارين، مناطق التوصيل|Phone orders, riders, delivery zones
+المخابز|Bakeries|الإنتاج اليومي، الخامات، البيع|Daily production, ingredients, sales
+محلات الحلويات|Pastry Shops|حجز التورت، المواعيد، البيع بالوزن|Cake orders, due dates, sale by weight
+المطابخ السحابية|Cloud Kitchens|أكتر من براند، تجميع الطلبات، التكلفة|Multiple brands, order hub, costing
+خدمات الكيترينج|Catering Services|حجز الحفلات، قوايم الأكل، تكلفة الفرد|Event booking, menus, cost per guest
+عربات الأكل|Food Trucks|بيع سريع من الموبايل، الموقع، أرباح اليوم|Fast mobile sales, location, daily profit
+محامص البن|Coffee Roasteries|التحميص والخلطات، البيع بالوزن، المخزون|Roasting and blends, sale by weight, stock
+محلات العصاير|Juice Bars|الأصناف والأحجام، الخامات، الشيفتات|Items and sizes, ingredients, shifts
+محلات الجزارة|Butcher Shops|البيع بالوزن، التقطيع والهالك، الحجوزات|Sale by weight, cuts and waste, reservations
+محلات الأسماك|Seafood Shops|سعر اليوم، الوزن والتجهيز، التوصيل|Daily prices, weight and prep, delivery
+# retail|المحلات والتجارة|Retail & Trade
+السوبر ماركت|Supermarkets|باركود، المخزون، الصلاحية|Barcode, stock, expiry
+محلات الملابس|Clothing Stores|المقاسات والألوان، الاستبدال، العروض|Sizes and colours, exchanges, offers
+محلات الأحذية والشنط|Shoes & Bags Stores|المقاسات، الجرد، الفروع|Sizes, stock counts, branches
+محلات الموبايلات|Mobile Phone Shops|رقم السيريال، الصيانة، التقسيط|Serial numbers, repairs, instalments
+محلات الكمبيوتر|Computer Stores|تجميع الأجهزة، الضمان، الصيانة|PC builds, warranty, repairs
+الأجهزة الكهربائية|Home Appliances|الضمان، التوصيل والتركيب، الأقساط|Warranty, delivery and install, instalments
+معارض الأثاث|Furniture Showrooms|طلبات التفصيل، العربون، مواعيد التسليم|Custom orders, deposits, delivery dates
+محلات الدهب والمجوهرات|Jewelry Stores|الوزن والعيار، سعر اليوم، المصنعية|Weight and karat, daily price, workmanship
+محلات العطور ومستحضرات التجميل|Perfume & Cosmetics|التركيبات، المخزون، نقط العملاء|Blends, stock, loyalty points
+المكتبات والأدوات المدرسية|Stationery Stores|الأصناف، التصوير والطباعة، المدارس|Items, copying and printing, school orders
+محلات لعب الأطفال|Toy Stores|الأقسام والأعمار، الجرد، العروض|Age sections, stock counts, offers
+محلات الورد والهدايا|Flower & Gift Shops|طلبات المناسبات، التوصيل، كارت الهدية|Occasion orders, delivery, gift cards
+تجارة الجملة|Wholesale|أسعار لكل عميل، الآجل، كشف الحساب|Customer price lists, credit, statements
+شركات التوزيع|Distribution Companies|سيارات التوزيع، المناديب، التحصيل|Delivery vans, reps, collections
+المتاجر الإلكترونية|Online Stores|المنتجات والطلبات، الشحن، الدفع|Products and orders, shipping, payments
+محلات مواد البناء|Building Materials Stores|بيع بالوحدة والطن، النقل، الآجل|Sale by unit or ton, transport, credit
+محلات الأدوات الصحية والكهربائية|Plumbing & Electrical Supplies|آلاف الأصناف، بحث سريع، الأسعار|Large catalogues, quick search, pricing
+محلات الدهانات|Paint Stores|خلط الألوان، أكواد الألوان، المخزون|Colour mixing, colour codes, stock
+محلات المفروشات والستاير|Textiles & Curtains|المقاسات، التفصيل، التركيب|Measurements, tailoring, installation
+محلات الأقمشة|Fabric Stores|البيع بالمتر، الأثواب، الباقي من كل توب|Sale by metre, rolls, remaining length
+محلات الموازين والبيع بالكيلو|Sale-by-Weight Shops|ربط الميزان، الباركود، الهالك|Scale integration, barcode, waste
+المولات وتأجير المحلات|Malls & Store Leasing|عقود المحلات، الإيجارات، الخدمات|Store leases, rent, services
+# education|التعليم والتدريب|Education & Training
+المدارس|Schools|الطلاب والفصول، الدرجات، المصروفات|Students and classes, grades, fees
+الحضانات|Nurseries|حضور الأطفال، تقرير يومي للأهل، الاشتراكات|Child attendance, daily parent report, fees
+السناتر التعليمية|Tutoring Centers|المجموعات، حضور بالكود، حساب المدرس|Groups, code attendance, teacher shares
+المدرس الخصوصي|Private Tutors|جدول الحصص، الدرجات، المدفوعات|Lesson schedule, marks, payments
+الجامعات والمعاهد|Universities & Institutes|تسجيل المواد، الجداول، النتائج|Course registration, timetables, results
+مراكز الكورسات|Training Centers|الدورات، المتدربين، الشهادات|Courses, trainees, certificates
+منصات التعليم أونلاين|E-learning Platforms|فيديوهات محمية، اختبارات، متابعة التقدم|Protected videos, quizzes, progress
+مراكز اللغات|Language Centers|اختبار المستوى، المجموعات، الشهادات|Placement tests, groups, certificates
+مراكز تحفيظ القرآن|Quran Centers|الحفظ والمراجعة، الحضور، تقارير الأهل|Memorisation and revision, attendance, parent reports
+الامتحانات الإلكترونية|Online Exams|بنك أسئلة، تصحيح تلقائي، النتائج|Question bank, auto marking, results
+المكتبات العامة|Libraries|الاستعارة والإرجاع، الفهرس، الغرامات|Lending and returns, catalogue, fines
+أتوبيسات المدارس|School Buses|خطوط السير، صعود ونزول الطالب، تنبيه الأهل|Routes, boarding log, parent alerts
+السكن الطلابي|Student Housing|الغرف والأسرّة، الإيجار، البلاغات|Rooms and beds, rent, maintenance requests
+مدارس تعليم القيادة|Driving Schools|الحصص، السيارات والمدربين، الاختبارات|Lessons, cars and instructors, tests
+مراكز الموهوبين والأنشطة|Kids Activity Centers|الورش، حجز الأماكن، الاشتراكات|Workshops, seat booking, subscriptions
+شؤون الخريجين والتدريب العملي|Alumni & Internships|بيانات الخريجين، فرص التدريب، المتابعة|Alumni records, internships, follow-up
+# realestate|العقارات والمقاولات|Real Estate & Construction
+التسويق العقاري|Real Estate Marketing|الوحدات، العملاء المهتمين، العمولات|Listings, leads, commissions
+التطوير العقاري|Property Development|المشاريع والوحدات، الأقساط، العقود|Projects and units, instalments, contracts
+إدارة الأملاك والإيجارات|Property & Rent Management|عقود الإيجار، تنبيه التحصيل، الصيانة|Leases, collection alerts, maintenance
+إدارة الكمبوندات|Compound Management|السكان، الاشتراكات، بلاغات الصيانة|Residents, fees, maintenance requests
+اتحاد الملاك|Owners' Associations|اشتراك كل شقة، المصروفات، كشف واضح|Unit fees, expenses, clear statements
+شركات المقاولات|Contracting Companies|المشاريع، المستخلصات، مصاريف الموقع|Projects, payment certificates, site costs
+التشطيبات والديكور|Finishing & Decoration|المقايسات، مراحل التنفيذ، دفعات العميل|Estimates, work stages, client payments
+المكاتب الهندسية|Engineering Offices|المشاريع والرسومات، المراجعات، الأتعاب|Projects and drawings, revisions, fees
+الإشراف على المواقع|Site Supervision|تقرير يومي بالصور، العمالة، نسبة التنفيذ|Daily photo reports, labour, progress
+تأجير المعدات الثقيلة|Heavy Equipment Rental|حجز المعدات، ساعات التشغيل، الصيانة|Equipment booking, running hours, maintenance
+مساحات العمل المشتركة|Coworking Spaces|حجز المكاتب والقاعات، الباقات، الدخول|Desk and room booking, plans, access
+المزادات العقارية|Property Auctions|القطع، المزايدين، التأمين والنتائج|Lots, bidders, deposits and results
+مصانع الخرسانة الجاهزة|Ready-Mix Concrete|طلبات الصب، الخلطات، حركة السيارات|Pour orders, mixes, truck tracking
+صيانة المصاعد|Elevator Maintenance|عقود الصيانة، الزيارات، قطع الغيار|Service contracts, visits, spare parts
+# transport|السيارات والنقل|Automotive & Transport
+معارض السيارات|Car Showrooms|السيارات والأوراق، الأقساط، العملاء|Cars and papers, instalments, customers
+مراكز صيانة السيارات|Car Service Centers|كارت الصيانة، قطع الغيار، تاريخ العربية|Job cards, parts, vehicle history
+مغاسل السيارات|Car Washes|الدور، أنواع الغسيل، الاشتراكات|Queue, wash types, memberships
+تأجير السيارات|Car Rental|الحجز والعقود، التأمين، حالة العربية|Booking and contracts, deposits, car condition
+محلات قطع الغيار|Auto Parts Stores|بحث بالموديل، البدائل، المخزون|Search by model, alternatives, stock
+مراكز الكاوتش والبطاريات|Tyres & Batteries|المقاسات، الضمان، تنبيه التغيير|Sizes, warranty, replacement alerts
+شركات الشحن|Shipping Companies|بوليصة لكل شحنة، التتبع، التحصيل|Waybills, tracking, cash on delivery
+مكاتب التوصيل والمناديب|Courier Offices|توزيع الطلبات، حساب المندوب، المناطق|Order dispatch, courier accounts, zones
+نقل البضائع|Freight Transport|الرحلات، السولار، حساب كل عربية|Trips, fuel, per-truck accounts
+إدارة أسطول السيارات|Fleet Management|الصيانة الدورية، السواقين، المصاريف|Scheduled service, drivers, costs
+نقل الموظفين|Staff Transportation|خطوط السير، الحضور، حساب الشركات|Routes, attendance, company billing
+الجراجات ومواقف السيارات|Parking Lots|دخول وخروج، الحساب بالساعة، الاشتراكات|Entry and exit, hourly rates, passes
+حجز تذاكر الأتوبيس|Bus Ticketing|الرحلات والكراسي، التذاكر، المحطات|Trips and seats, tickets, stations
+التخليص الجمركي|Customs Clearance|ملف كل شحنة، المستندات، المصاريف|Shipment files, documents, charges
+محطات البنزين|Fuel Stations|قراءة العدادات، الورديات، المخزون|Meter readings, shifts, stock
+الدراجات والموتوسيكلات|Motorcycles & Bikes|البيع والأقساط، الصيانة، قطع الغيار|Sales and instalments, service, parts
+# tourism|السياحة والترفيه|Tourism & Entertainment
+الفنادق|Hotels|حجز الغرف، الاستقبال، خدمة الغرف|Room booking, front desk, housekeeping
+الشقق الفندقية|Serviced Apartments|الحجوزات، النضافة، حساب المالك|Reservations, cleaning, owner accounts
+شركات السياحة|Travel Agencies|البرامج، الحجوزات، حساب الموردين|Packages, bookings, supplier accounts
+رحلات الحج والعمرة|Hajj & Umrah Trips|بيانات المعتمرين، التسكين، المدفوعات|Pilgrim records, room allocation, payments
+الرحلات الداخلية|Local Trips|الرحلات والأماكن، العربون، كشف الركاب|Trips and seats, deposits, passenger lists
+المنتجعات والقرى السياحية|Resorts|الوحدات، الدخول والأنشطة، الفواتير|Units, access and activities, billing
+قاعات الأفراح|Wedding Halls|تقويم الحجز، الباقات، الدفعات|Booking calendar, packages, payments
+تنظيم الحفلات والمؤتمرات|Event Management|التذاكر، تسجيل الحضور، الموردين|Tickets, attendee check-in, suppliers
+السينمات والمسارح|Cinemas & Theatres|العروض والكراسي، التذاكر، البوفيه|Shows and seats, tickets, snack bar
+الملاهي ومناطق الأطفال|Amusement & Kids Areas|تذاكر بالوقت، كارت الشحن، أعياد الميلاد|Timed tickets, top-up cards, birthdays
+محلات البلايستيشن|Gaming Lounges|حساب بالساعة، الأجهزة، المشروبات|Hourly billing, consoles, drinks
+المتاحف والمعارض|Museums & Exhibitions|التذاكر، الجولات، إحصائيات الزوار|Tickets, guided tours, visitor statistics
+# beauty|الجمال والعناية|Beauty & Care
+صالونات التجميل|Beauty Salons|حجز المواعيد، نسبة كل موظفة، الباقات|Appointments, staff commission, packages
+صالونات الحلاقة|Barber Shops|الدور والحجز، الحلاقين، الحساب|Queue and booking, barbers, payments
+مراكز السبا والمساج|Spa Centers|الغرف والجلسات، الباقات، المنتجات|Rooms and sessions, packages, products
+مراكز العناية بالأظافر|Nail Studios|المواعيد، الفنيات، المنتجات|Appointments, technicians, products
+خبيرات المكياج|Makeup Artists|حجز المناسبات، العربون، المواعيد|Event booking, deposits, schedule
+أتيليهات فساتين الزفاف|Bridal Ateliers|حجز وتأجير الفساتين، المقاسات، البروفات|Dress rental, measurements, fittings
+الخياطة والتفصيل|Tailoring|مقاسات العميل، مواعيد التسليم، الحساب|Client measurements, delivery dates, payments
+مراكز الحنة والتاتو المؤقت|Henna Studios|المواعيد، التصميمات، الأسعار|Appointments, designs, pricing
+مغاسل الملابس|Laundries|استلام بالكود، حالة القطعة، التوصيل|Tagged items, item status, delivery
+استوديوهات التصوير|Photography Studios|حجز الجلسات، تسليم الصور، الباقات|Session booking, photo delivery, packages
+# industry|المصانع والإنتاج|Manufacturing
+المصانع|Factories|أوامر الإنتاج، الخامات، تكلفة المنتج|Production orders, materials, product cost
+مصانع الملابس|Garment Factories|القص والتشغيل، المقاسات، إنتاج العامل|Cutting and sewing, sizes, worker output
+مصانع الأغذية|Food Factories|الوصفات، التشغيلات، الجودة والصلاحية|Recipes, batches, quality and expiry
+مصانع البلاستيك|Plastic Factories|الماكينات والقوالب، الهالك، الأوامر|Machines and moulds, scrap, orders
+مصانع الأثاث وورش النجارة|Furniture & Carpentry|أمر شغل لكل قطعة، الخشب، مراحل التصنيع|Work order per piece, wood stock, stages
+ورش الحدادة والألوميتال|Metal & Aluminium Workshops|المقاسات، عرض السعر، التركيب|Measurements, quotations, installation
+المطابع|Printing Houses|أوامر الطباعة، الورق والأحبار، التسليم|Print jobs, paper and ink, delivery
+مصانع الكرتون والتغليف|Packaging Factories|المقاسات، أوامر التشغيل، التسليم|Sizes, job orders, delivery
+مصانع المياه المعدنية|Bottled Water Plants|الإنتاج، العبوات المرتجعة، التوزيع|Production, returnable bottles, distribution
+مصانع الأدوية ومستحضرات التجميل|Pharma & Cosmetics Plants|التشغيلات، اختبارات الجودة، التتبع|Batches, quality tests, traceability
+مصانع الرخام والجرانيت|Marble & Granite|الألواح والمقاسات، القص، الفاقد|Slabs and sizes, cutting, waste
+مصانع الزجاج|Glass Factories|المقاسات، التقطيع، أوامر التسليم|Dimensions, cutting, delivery orders
+صيانة الماكينات|Machine Maintenance|جدول الصيانة، الأعطال، قطع الغيار|Maintenance plan, breakdowns, spare parts
+مراقبة الجودة|Quality Control|نقط الفحص، العيوب، تقارير الجودة|Inspection points, defects, quality reports
+إعادة التدوير والخردة|Recycling & Scrap|الوزن والأنواع، الشراء والبيع، المخزون|Weight and types, buying and selling, stock
+السلامة المهنية|Occupational Safety|الحوادث، التفتيش، التصاريح|Incidents, inspections, permits
+# services|الخدمات والصيانة|Services & Maintenance
+صيانة الأجهزة المنزلية|Appliance Repair|البلاغات، توزيع الفنيين، الضمان|Service calls, technician dispatch, warranty
+صيانة التكييفات|AC Maintenance|الزيارات، العقود، تنبيه الصيانة|Visits, contracts, service reminders
+صيانة الموبايل واللاب توب|Phone & Laptop Repair|كود لكل جهاز، حالة الإصلاح، القطع|Device code, repair status, parts
+شركات النظافة|Cleaning Companies|جدول الزيارات، فرق العمل، العقود|Visit schedule, teams, contracts
+مكافحة الحشرات|Pest Control|الزيارات، المواد المستخدمة، الضمان|Visits, materials used, warranty
+شركات الأمن والحراسة|Security Companies|توزيع الأفراد، الورديات، المواقع|Guard allocation, shifts, sites
+نقل العفش|Moving Companies|المعاينة، حجز الفريق، السعر|Survey, team booking, pricing
+السباكة والكهرباء المنزلية|Home Services|طلب فني، المواعيد، تقييم الخدمة|Technician requests, scheduling, ratings
+كاميرات المراقبة والشبكات|CCTV & Networks|المشاريع، الأجهزة والضمان، الزيارات|Projects, devices and warranty, visits
+شركات الإنترنت|Internet Providers|المشتركين، التجديد، الأعطال|Subscribers, renewals, faults
+الاشتراكات والتحصيل|Subscriptions & Collection|المشتركين، التحصيل الشهري، المتأخرات|Subscribers, monthly collection, arrears
+حجز المواعيد لأي نشاط|Appointment Booking|حجز أونلاين، تذكير، منع التعارض|Online booking, reminders, no conflicts
+تنظيم الطوابير والأدوار|Queue Management|أرقام الدور، شاشة النداء، وقت الانتظار|Queue numbers, call screen, waiting time
+تأجير مستلزمات الحفلات|Party Rental|القطع المتاحة، الحجز، المرتجع|Available items, booking, returns
+# professional|المكاتب والمهن الحرة|Professional Offices
+مكاتب المحاماة|Law Firms|القضايا، مواعيد الجلسات، الأتعاب|Cases, hearing dates, fees
+مكاتب المحاسبة|Accounting Offices|ملفات العملاء، المواعيد الضريبية، الأتعاب|Client files, tax deadlines, fees
+شركات التأمين|Insurance Agencies|الوثائق، التجديد، المطالبات|Policies, renewals, claims
+وكالات التسويق والإعلان|Marketing Agencies|حملات العملاء، المهام، الموافقات|Client campaigns, tasks, approvals
+مكاتب الترجمة|Translation Offices|الملفات، المترجمين، التسليم|Files, translators, delivery
+مكاتب التوظيف والعمالة|Employment Agencies|العمالة، العقود، التأشيرات|Workers, contracts, visas
+تحصيل الديون|Debt Collection|الحالات، المتابعة، نسب التحصيل|Cases, follow-up, collection rates
+الجمعيات الخيرية|Charities|التبرعات، الحالات، تقارير الصرف|Donations, beneficiaries, spending reports
+المساجد ودور المناسبات|Mosques & Community Halls|حجز القاعة، التبرعات، المصروفات|Hall booking, donations, expenses
+الشركات الناشئة|Startups|نسخة أولى سريعة، المستخدمين، الإحصائيات|Fast first version, users, analytics
+# agriculture|الزراعة والحيوان|Agriculture & Animals
+المزارع|Farms|الأراضي والمحاصيل، العمالة، تكلفة الفدان|Fields and crops, labour, cost per acre
+مزارع الدواجن|Poultry Farms|الدورات، العلف، النافق والوزن|Cycles, feed, mortality and weight
+مزارع المواشي والألبان|Cattle & Dairy Farms|ملف كل رأس، إنتاج اللبن، التحصينات|Animal records, milk yield, vaccinations
+المزارع السمكية|Fish Farms|الأحواض، العلف، جودة المياه|Ponds, feed, water quality
+العيادات البيطرية|Veterinary Clinics|ملف الحيوان، التطعيمات، المواعيد|Animal records, vaccinations, appointments
+محلات مستلزمات الحيوانات|Pet Shops|المنتجات، الرعاية والاستضافة، المواعيد|Products, grooming and boarding, appointments
+المشاتل|Plant Nurseries|النباتات، البيع، مواعيد الري|Plants, sales, watering schedule
+تجارة المحاصيل والأعلاف|Crops & Feed Trading|الأوزان والأسعار، المخازن، حساب التاجر|Weights and prices, stores, trader accounts
